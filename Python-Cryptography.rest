@@ -40,6 +40,8 @@ IPython
 Python Standard Library
 -----------------------
 
+.. code:: bash
+
   In [1]: hashlib.sha256(b'Niklas Andersson').hexdigest()
   Out[1]: '8d1d8eb0f51a950f725314ba967144f1d5ff923cd2cd4b728a3779d047db8572'
 
