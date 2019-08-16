@@ -26,6 +26,8 @@ We use Python3
 IPython
 -------
 
+.. code:: bash
+
   (.venv3) apt-get install ipython
   (.venv3) pip install ipython
   (.venv3) ipython
