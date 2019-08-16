@@ -36,3 +36,31 @@ IPython
   IPython 7.7.0 -- An enhanced Interactive Python. Type '?' for help.
 
   In [1]:    
+
+Python Standard Library
+-----------------------
+
+  In [1]: hashlib.sha256(b'Niklas Andersson').hexdigest()
+  Out[1]: '8d1d8eb0f51a950f725314ba967144f1d5ff923cd2cd4b728a3779d047db8572'
+
+  In [2]: data = hashlib.sha256(b'Niklas Andersson').digest()
+
+  In [3]: type(data)                                                                                                                
+  Out[3]: bytes
+
+  In [4]: len(data)                                                                                                                 
+  Out[4]: 32
+
+  In [5]: data = hashlib.sha1(b'Niklas Andersson').digest()
+
+  In [6]: len(data)                                                                                                                 
+  Out[7]: 20
+
+  In [8]: for b in data: 
+    ...:     print(f'{b:2x}', end='') 
+    ...:      
+    ...:                                                                                                                           
+  50bc17a2d141c4a7f3e21db96c22aa6edd3f6615
+
+  In [9]: hashlib.sha1(b'Niklas Andersson').hexdigest()                                                                             
+  Out[9]: '50bc17a2d141c4a7f3e21db96c22aa6edd3f6615'
