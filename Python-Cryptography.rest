@@ -65,4 +65,10 @@ Python Standard Library
   50bc17a2d141c4a7f3e21db96c22aa6edd3f6615
 
   In [9]: hashlib.sha1(b'Niklas Andersson').hexdigest()                                                                             
-  Out[9]: '50bc17a2d141c4a7f3e21db96c22aa6edd3f6615'
+  Out[9]: '50bc17a2d141c4a7f3e21db96c22aa6edd3f6615' 
+
+Libraries
+---------
+
+- Use https://github.com/Legrandin/pycryptodome (pip install pycryptodome). Latest version 3.8.2 as of May 2019. We use this instead of legacy https://github.com/dlitz/pycrypto (pip install pycrypto). And only in a virtualenv because of clashes with pycrypto.
+- https://github.com/pyca/cryptography Is another good library worth using. (pip install cryptography). Latest version is 2.7 from May 2019.
