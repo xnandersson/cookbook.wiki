@@ -42,7 +42,7 @@ Libraries
 
 - Use https://github.com/Legrandin/pycryptodome (pip install pycryptodome). Latest version 3.8.2 as of May 2019. We use this instead of legacy https://github.com/dlitz/pycrypto (pip install pycrypto). And only in a virtualenv because of clashes with pycrypto.
 - https://github.com/pyca/cryptography Is another good library worth using. (pip install cryptography). Latest version is 2.7 from May 2019.
-- In the ASN.1 space we have https://github.com/wbond/asn1crypto (pip install asn1crypto, latest version 0.24.0 from Dec 2017). Claimed to be a better version than https://github.com/etingof/pyasn1 (pip install pyasn1). Latest version 0.4.6 from Aug 2019.
+- In the ASN.1 space we have https://github.com/wbond/asn1crypto (pip install asn1crypto, latest version 0.24.0 from Dec 2017). Claimed to be a better version than https://github.com/etingof/pyasn1 (pip install pyasn1). Latest version 0.4.6 from Aug 2019. We also have https://github.com/kimgr/asn1ate/releases (0.6.0 from Nov 2017) pip install asn1ate that converts from ASN.1 syntax to Python code.
 
 Python Standard Library
 -----------------------
