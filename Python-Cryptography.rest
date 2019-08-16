@@ -7,6 +7,7 @@ We start with an experimental docker container based on ubuntu:eoan with access 
   $ docker run --rm -ti --device=/dev/tpm0 -v output:/output ubuntu:eoan /bin/bash
 
 Python 3
+--------
 We use Python3
 
 .. code:: bash
@@ -22,4 +23,14 @@ We use Python3
   pkg-resources 0.0.0  
   setuptools    40.8.0 
 
+IPython
+-------
 
+  (.venv3) apt-get install ipython
+  (.venv3) pip install ipython
+  (.venv3) ipython
+  Python 3.7.4 (default, Jul 29 2019, 03:51:40) 
+  Type 'copyright', 'credits' or 'license' for more information
+  IPython 7.7.0 -- An enhanced Interactive Python. Type '?' for help.
+
+  In [1]:    
