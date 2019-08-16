@@ -1,0 +1,7 @@
+Starting Point
+--------------
+We start with an experimental docker container based on ubuntu:eoan with access to host computers TPM 2.0 chip (TPM is optional). We share the directory output with the container.
+
+.. code:: bash
+
+  $ docker run --rm -ti --device=/dev/tpm0 -v output:/output ubuntu:eoan /bin/bash
